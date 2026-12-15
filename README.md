@@ -1,4 +1,4 @@
-# scan-port
+# Scan-port
 
 Le programme Python permet de scanner les ports d’une adresse IP afin d’identifier ceux qui sont ouverts. L’utilisateur commence par saisir l’adresse IP de la cible.
 
